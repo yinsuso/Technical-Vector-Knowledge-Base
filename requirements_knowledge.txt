@@ -1,0 +1,7 @@
+lancedb>=0.8.0
+sentence-transformers>=3.0.0
+torch>=2.0.0
+transformers>=4.30.0
+pyarrow>=14.0.0
+pyyaml>=6.0
+numpy>=1.24.0
